@@ -2,7 +2,7 @@
 
 Simple Low distortion Power Amplifier
 
-Design files (schematics, PCB layouts, BOMs) can be found at [DiPho/releases](https://github.com/sinara-hw/SiLPA/releases).
+Design files (schematics, PCB layouts, BOMs) can be found at [SiLPA/releases](https://github.com/sinara-hw/SiLPA/releases).
 
 ## Overview
 
