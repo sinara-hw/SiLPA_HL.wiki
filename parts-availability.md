@@ -1,0 +1,1 @@
+https://github.com/sinara-hw/Kasli/issues/97
